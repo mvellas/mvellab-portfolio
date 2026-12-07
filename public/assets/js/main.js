@@ -32,7 +32,7 @@
     lastFocused = trigger;
     modalTitle.textContent = trigger.dataset.title || 'Preview';
     modalImage.src = trigger.dataset.preview || '';
-    modalImage.alt = `Preview ampliado de ${trigger.dataset.title || 'projeto'}`;
+    modalImage.alt = `Expanded preview of ${trigger.dataset.title || 'project'}`;
     modalDesc.textContent = trigger.dataset.desc || '';
     modalLink.href = trigger.dataset.url || '#';
     modal.hidden = false;
